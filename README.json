@@ -710,7 +710,7 @@
                 "open_issues": 60,
                 "owner": "valor-software",
                 "repo": "ng2-charts",
-                "stars": 2396,
+                "stars": 2397,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:39:44.636Z"
@@ -1206,7 +1206,7 @@
                 "open_issues": 16,
                 "owner": "MurhafSousli",
                 "repo": "ngx-sharebuttons",
-                "stars": 533,
+                "stars": 534,
                 "topics": [
                   "angular",
                   "share",
@@ -1274,7 +1274,7 @@
                 "open_issues": 39,
                 "owner": "jfcere",
                 "repo": "ngx-markdown",
-                "stars": 1194,
+                "stars": 1195,
                 "topics": [
                   "angular",
                   "clipboard",
@@ -1837,7 +1837,7 @@
                     "open_issues": 329,
                     "owner": "text-mask",
                     "repo": "text-mask",
-                    "stars": 8196,
+                    "stars": 8197,
                     "topics": [
                       "angular",
                       "ember",
@@ -1958,7 +1958,7 @@
                     "open_issues": 415,
                     "owner": "valor-software",
                     "repo": "ng2-file-upload",
-                    "stars": 1892,
+                    "stars": 1893,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T15:39:44.636Z"
@@ -2337,7 +2337,7 @@
                 "open_issues": 2,
                 "owner": "vmware-archive",
                 "repo": "clarity",
-                "stars": 6380,
+                "stars": 6379,
                 "topics": [
                   "accessibility",
                   "accessible-components",
@@ -2376,7 +2376,7 @@
                 "open_issues": 620,
                 "owner": "valor-software",
                 "repo": "ngx-bootstrap",
-                "stars": 5513,
+                "stars": 5512,
                 "topics": [
                   "angular",
                   "bootstrap",
@@ -2516,7 +2516,7 @@
                 "open_issues": 1414,
                 "owner": "angular",
                 "repo": "components",
-                "stars": 25050,
+                "stars": 25051,
                 "topics": [
                   "angular",
                   "angular-components",
@@ -2542,7 +2542,7 @@
                 "open_issues": 1185,
                 "owner": "primefaces",
                 "repo": "primeng",
-                "stars": 12487,
+                "stars": 12485,
                 "topics": [
                   "angular",
                   "charts",
@@ -2569,10 +2569,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-24T08:46:41Z",
-                "open_issues": 782,
+                "open_issues": 780,
                 "owner": "NG-ZORRO",
                 "repo": "ng-zorro-antd",
-                "stars": 9196,
+                "stars": 9198,
                 "topics": [
                   "angular",
                   "angular-components",
@@ -2634,7 +2634,7 @@
                 "open_issues": 164,
                 "owner": "IgniteUI",
                 "repo": "igniteui-angular",
-                "stars": 598,
+                "stars": 597,
                 "topics": [
                   "angular",
                   "angular-charts",
@@ -2810,10 +2810,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T02:53:52Z",
-                "open_issues": 496,
+                "open_issues": 495,
                 "owner": "ionic-team",
                 "repo": "ionic-framework",
-                "stars": 52773,
+                "stars": 52775,
                 "topics": [
                   "angular",
                   "capacitor",
@@ -2853,7 +2853,7 @@
                 "open_issues": 15,
                 "owner": "OnsenUI",
                 "repo": "OnsenUI",
-                "stars": 8851,
+                "stars": 8849,
                 "topics": [
                   "android",
                   "angular",
@@ -2897,7 +2897,7 @@
                 "open_issues": 496,
                 "owner": "akveo",
                 "repo": "ngx-admin",
-                "stars": 25660,
+                "stars": 25659,
                 "topics": [
                   "admin",
                   "admin-dashboard",
@@ -3179,11 +3179,11 @@
             "id": 51457456,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:04:17Z",
+            "last_commit": "2026-11-28T13:55:05Z",
             "open_issues": 82,
             "owner": "mgechev",
             "repo": "codelyzer",
-            "stars": 2467,
+            "stars": 2468,
             "topics": [
               "angular",
               "angular-cli",
@@ -5168,8 +5168,8 @@
             "id": 55400726,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T00:23:12Z",
-            "open_issues": 67,
+            "last_commit": "2026-11-29T07:07:01Z",
+            "open_issues": 70,
             "owner": "Alfresco",
             "repo": "alfresco-ng2-components",
             "stars": 304,
@@ -5203,7 +5203,7 @@
             "open_issues": 10,
             "owner": "cloudinary",
             "repo": "cloudinary_angular",
-            "stars": 302,
+            "stars": 303,
             "topics": [
               "angular-components",
               "angularjs",
@@ -5613,10 +5613,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T12:13:39Z",
-            "open_issues": 226,
+            "open_issues": 227,
             "owner": "angular",
             "repo": "angular-cli",
-            "stars": 27025,
+            "stars": 27026,
             "topics": [
               "angular",
               "angular-cli",
@@ -6046,7 +6046,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:21:12.751Z",
+    "last_updated": "2026-11-29T12:34:54.416Z",
     "original_repository_info": {
       "archived": false,
       "description": "Catalog of Angular 2+ Components & Libraries",
